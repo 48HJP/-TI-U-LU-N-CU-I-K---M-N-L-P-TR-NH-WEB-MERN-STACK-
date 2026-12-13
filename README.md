@@ -63,8 +63,8 @@ online-classroom-mern/
 
 ### Bước 1: Clone repository
 ```bash
-git clone <URL_GITHUB_CUA_BAN>
-cd online-classroom-mern
+git clone https://github.com/48HJP/-TI-U-LU-N-CU-I-K---M-N-L-P-TR-NH-WEB-MERN-STACK-.git
+cd -TI-U-LU-N-CU-I-K---M-N-L-P-TR-NH-WEB-MERN-STACK-
 ```
 
 ### Bước 2: Cấu hình biến môi trường
